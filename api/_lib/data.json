@@ -1,0 +1,82 @@
+[
+  {
+    "id": "seed-1",
+    "type": "image",
+    "title": "Misty Mountain Sunrise 4K",
+    "src": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&q=80",
+    "thumbnail": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=70",
+    "downloadUrl": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=3840&q=90",
+    "monetizedUrl": "",
+    "createdAt": 1700000000000
+  },
+  {
+    "id": "seed-2",
+    "type": "image",
+    "title": "Neon City Night Skyline",
+    "src": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=1920&q=80",
+    "thumbnail": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=600&q=70",
+    "downloadUrl": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=3840&q=90",
+    "monetizedUrl": "",
+    "createdAt": 1700000001000
+  },
+  {
+    "id": "seed-3",
+    "type": "image",
+    "title": "Aurora Borealis Over Iceland",
+    "src": "https://images.unsplash.com/photo-1483347756197-71ef80e95f73?w=1920&q=80",
+    "thumbnail": "https://images.unsplash.com/photo-1483347756197-71ef80e95f73?w=600&q=70",
+    "downloadUrl": "https://images.unsplash.com/photo-1483347756197-71ef80e95f73?w=3840&q=90",
+    "monetizedUrl": "",
+    "createdAt": 1700000002000
+  },
+  {
+    "id": "seed-4",
+    "type": "image",
+    "title": "Cyberpunk Street Neon Glow",
+    "src": "https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?w=1920&q=80",
+    "thumbnail": "https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?w=600&q=70",
+    "downloadUrl": "https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?w=3840&q=90",
+    "monetizedUrl": "",
+    "createdAt": 1700000003000
+  },
+  {
+    "id": "seed-5",
+    "type": "video",
+    "title": "Ocean Waves Slow Motion",
+    "src": "https://cdn.pixabay.com/video/2024/03/15/204306-924595754_large.mp4",
+    "thumbnail": "https://images.unsplash.com/photo-1505142468610-359e7d316be0?w=600&q=70",
+    "downloadUrl": "https://cdn.pixabay.com/video/2024/03/15/204306-924595754_large.mp4",
+    "monetizedUrl": "",
+    "createdAt": 1700000004000
+  },
+  {
+    "id": "seed-6",
+    "type": "image",
+    "title": "Galaxy Nebula Deep Space",
+    "src": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=1920&q=80",
+    "thumbnail": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=600&q=70",
+    "downloadUrl": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=3840&q=90",
+    "monetizedUrl": "",
+    "createdAt": 1700000005000
+  },
+  {
+    "id": "seed-7",
+    "type": "image",
+    "title": "Tropical Beach Paradise",
+    "src": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1920&q=80",
+    "thumbnail": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=70",
+    "downloadUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=3840&q=90",
+    "monetizedUrl": "",
+    "createdAt": 1700000006000
+  },
+  {
+    "id": "seed-8",
+    "type": "image",
+    "title": "Forest Path in Autumn",
+    "src": "https://images.unsplash.com/photo-1448375240586-882707db888b?w=1920&q=80",
+    "thumbnail": "https://images.unsplash.com/photo-1448375240586-882707db888b?w=600&q=70",
+    "downloadUrl": "https://images.unsplash.com/photo-1448375240586-882707db888b?w=3840&q=90",
+    "monetizedUrl": "",
+    "createdAt": 1700000007000
+  }
+]
